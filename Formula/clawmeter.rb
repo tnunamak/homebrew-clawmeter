@@ -1,8 +1,8 @@
 class Clawmeter < Formula
   desc "Claude Code usage monitor with system tray"
   homepage "https://github.com/tnunamak/clawmeter"
-  url "https://github.com/tnunamak/clawmeter/archive/refs/tags/v0.70.0.tar.gz"
-  sha256 "ec8f1293253e9fcb578d13498b5980d785dead5752a8d76dd2e8571c1f0b6b39"
+  url "https://github.com/tnunamak/clawmeter/archive/refs/tags/v0.70.3.tar.gz"
+  sha256 "ccdbe01f92423809a34a26706761d686d5bf2ef6b4f1e924f849c0e61a9f7831"
   license "MIT"
 
   depends_on "go" => :build
